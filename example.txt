@@ -1,1 +1,3 @@
 Hello, this is an example text
+
+This is the proof git and github are communicating
